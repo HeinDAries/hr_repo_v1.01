@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR C&B System | Medical Company</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2a37;
+      --muted: #5b6b7f;
+      --primary: #1d4ed8;
+      --secondary: #0f766e;
+      --accent: #f59e0b;
+      --border: #dbe5f0;
+      --shadow: 0 8px 24px rgba(16, 24, 40, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    header {
+      background: linear-gradient(120deg, #1d4ed8, #0f766e);
+      color: white;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.95;
+      max-width: 900px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    .card h3 {
+      margin-bottom: 6px;
+      margin-top: 14px;
+      font-size: 1rem;
+      color: var(--secondary);
+    }
+
+    ul {
+      margin: 8px 0 0 18px;
+      padding: 0;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      font-size: 0.93rem;
+    }
+
+    th {
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 600;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #fffbeb;
+      color: #92400e;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>HR Compensation & Benefits (C&B) System Blueprint</h1>
+      <p>
+        Medical company workforce design for <strong>100 staff</strong>: 30% Sales, 20% Logistics,
+        25% Manufacturing/Operations, 15% Corporate Functions, and 10% R&D/Quality.
+        This page provides a practical framework for job evaluation, salary bands,
+        merit increases, benefits & allowances, and incentives/variable pay.
+      </p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>1) Job Evaluation Framework</h2>
+        <p class="muted">Use a point-factor model with annual calibration.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Factor</th>
+              <th>Weight</th>
+              <th>Scoring Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Knowledge & Compliance</td><td>30%</td><td>Medical regulations, GMP, SOP mastery</td></tr>
+            <tr><td>Problem Solving</td><td>25%</td><td>Complexity and decision quality</td></tr>
+            <tr><td>Impact</td><td>25%</td><td>Revenue, patient safety, supply continuity</td></tr>
+            <tr><td>Communication & Leadership</td><td>20%</td><td>Cross-functional influence and team scope</td></tr>
+          </tbody>
+        </table>
+        <span class="tag">Job Grades: G1-G10</span>
+      </article>
+
+      <article class="card">
+        <h2>2) Salary Bands Setting</h2>
+        <p class="muted">Build salary ranges by grade and market medians.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Grade</th>
+              <th>Monthly Min</th>
+              <th>Midpoint</th>
+              <th>Monthly Max</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>G1-G3 (Support)</td><td>$700</td><td>$900</td><td>$1,200</td></tr>
+            <tr><td>G4-G6 (Specialist)</td><td>$1,250</td><td>$1,700</td><td>$2,350</td></tr>
+            <tr><td>G7-G8 (Manager)</td><td>$2,400</td><td>$3,100</td><td>$4,100</td></tr>
+            <tr><td>G9-G10 (Head/Director)</td><td>$4,200</td><td>$5,300</td><td>$6,800</td></tr>
+          </tbody>
+        </table>
+        <h3>Governance</h3>
+        <ul>
+          <li>Range spread: 40-60% depending on job family.</li>
+          <li>Annual market benchmarking for healthcare/medical peers.</li>
+          <li>Promotion increases guided by compa-ratio and criticality.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3) Merit Increase Matrix</h2>
+        <p class="muted">Link performance rating and compa-ratio position.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Performance</th>
+              <th>&lt; 90% Midpoint</th>
+              <th>90-110% Midpoint</th>
+              <th>&gt; 110% Midpoint</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Outstanding</td><td>8.0%</td><td>6.5%</td><td>4.5%</td></tr>
+            <tr><td>Exceeds</td><td>6.0%</td><td>4.5%</td><td>3.0%</td></tr>
+            <tr><td>Meets</td><td>4.0%</td><td>3.0%</td><td>1.5%</td></tr>
+            <tr><td>Below</td><td>0-1.0%</td><td>0%</td><td>0%</td></tr>
+          </tbody>
+        </table>
+        <span class="tag">Merit Budget Guide: 3.8% of payroll</span>
+      </article>
+
+      <article class="card">
+        <h2>4) Benefits & Allowances</h2>
+        <p class="muted">Design benefits by employee segment and legal compliance.</p>
+        <ul>
+          <li><strong>Core:</strong> Medical insurance, life insurance, social security, annual physical check-up.</li>
+          <li><strong>Sales:</strong> Transport allowance, mobile/data support, field meal allowance.</li>
+          <li><strong>Logistics:</strong> Shift allowance, hazard/PPE support, attendance premium.</li>
+          <li><strong>Manufacturing:</strong> Night shift premium, meal subsidy, uniform & laundry support.</li>
+          <li><strong>Corporate/R&D:</strong> Learning allowance, certification sponsorship, wellness benefit.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>5) Incentives & Variable Pay</h2>
+        <p class="muted">Pay for results with business-weighted KPIs.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Population</th>
+              <th>Variable Target</th>
+              <th>Core KPI Mix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Sales (30 staff)</td><td>15-25% annual</td><td>Revenue 60%, margin 20%, collection 20%</td></tr>
+            <tr><td>Logistics (20 staff)</td><td>8-12% annual</td><td>OTIF 40%, inventory accuracy 30%, cost/route 30%</td></tr>
+            <tr><td>Operations (25 staff)</td><td>6-10% annual</td><td>Yield 35%, quality 35%, downtime 30%</td></tr>
+            <tr><td>Corporate/R&D (25 staff)</td><td>5-12% annual</td><td>Project milestones 40%, compliance 30%, productivity 30%</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="card">
+        <h2>Implementation Timeline (90 Days)</h2>
+        <ol>
+          <li><strong>Month 1:</strong> Role mapping, job evaluation workshops, and market data review.</li>
+          <li><strong>Month 2:</strong> Approve salary bands, merit matrix, and allowance policies.</li>
+          <li><strong>Month 3:</strong> Manager communication, employee briefing, and payroll system rollout.</li>
+        </ol>
+        <h3>Key Controls</h3>
+        <ul>
+          <li>C&B committee review (HR + Finance + Business Heads).</li>
+          <li>Quarterly pay-equity monitoring by gender and function.</li>
+          <li>Annual policy refresh aligned to medical market movement.</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer>
+      HR C&B System Draft • Designed for a 100-employee Medical Company
+    </footer>
+  </main>
+</body>
+</html>
